@@ -116,7 +116,7 @@ const campingRaxalpe: CampsiteConfig = {
       },
       {
         title: "Wandern & Rax-Seilbahn",
-        text: "Die Seilbahn liegt nebenan, der RUFbus bringt dich gratis zu Wanderwegen und Klettersteigen.",
+        text: "Die Seilbahn liegt nebenan, der RUFbus bringt dich gratis zu Wanderzielen und Kulturveranstaltungen.",
         image: { src: `${IMG}/hero-cbb6f81640.webp`, alt: "Wanderkarten und Sitzbänke vor der Lodge" },
       },
     ],
